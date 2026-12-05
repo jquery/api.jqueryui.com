@@ -487,10 +487,10 @@
 			<desc>Determine whether a date picker has been disabled.</desc>
 		</method>
 		<method name="hide">
-			<desc>Close a previously opened date picker.</desc>
+			<desc>Closes an open popup; does not change visibility of inline datepickers.</desc>
 		</method>
 		<method name="show">
-			<desc>Open the date picker. If the datepicker is attached to an input, the input must be visible for the datepicker to be shown.</desc>
+			<desc>Opens the popup; its input must be visible, and the method does not change visibility of inline datepickers.</desc>
 		</method>
 		<method name="refresh">
 			<desc>Redraw the date picker, after having made some external modifications.</desc>
